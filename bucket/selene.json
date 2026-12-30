@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Local-first code intelligence for AI agents, in Rust",
   "homepage": "https://selenecode.com",
   "license": "PolyForm-Noncommercial-1.0.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Mess69/selenecode-releases/releases/download/v0.2.0/selene-x86_64-pc-windows-msvc.zip",
-      "hash": "f878a86626e626d7a4ac383fceb4e7e43d5283712422b14194240eb6fa227a81"
+      "url": "https://github.com/Mess69/selenecode-releases/releases/download/v0.3.0/selene-x86_64-pc-windows-msvc.zip",
+      "hash": "7a27946a781d337124ccecd3371b063b0c7e3fe7e28c217e7a9bb2325bf85668"
     }
   },
   "bin": "selene.exe",
